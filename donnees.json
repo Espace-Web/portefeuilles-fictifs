@@ -1,0 +1,18 @@
+{
+  "titres": [
+    {"cle":"XEQT","nom":"FNB mondial","devise":"CAD","frais":0,"chute":0.30,"pourquoi":"La base : des milliers d'entreprises de plusieurs pays, sans conversion.","signal":"Aucun : à garder au moins cinq ans."},
+    {"cle":"SMH","nom":"Semi-conducteurs","devise":"USD","frais":0.015,"chute":0.41,"pourquoi":"Des entreprises rentables, 33 % sous le sommet de l'année au départ. Risque : un seul secteur.","signal":"Nvidia et TSMC annoncent toutes deux des ventes en baisse sur un an."},
+    {"cle":"CCO","nom":"Cameco (uranium)","devise":"CAD","frais":0,"chute":0.56,"pourquoi":"Pari sur le nucléaire et la sécurité énergétique. Risque : production en baisse de 20 % et prix élevé.","source":"https://finance.yahoo.com/markets/stocks/articles/buy-hold-sell-cameco-stock-142900862.html","signal":"L'objectif de production est encore réduit au prochain rapport trimestriel."},
+    {"cle":"FBTC","nom":"Bitcoin (FNB canadien)","devise":"CAD","frais":0,"chute":0.55,"pourquoi":"La plus connue des cryptos. Risque : aucun profit à mesurer et 7,1 G$ US sortis des FNB américains en 2026.","source":"https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/","signal":"Une semaine se termine sous 20,22 $, le creux de décembre 2026."},
+    {"cle":"OUST","nom":"Ouster (lidar)","devise":"USD","frais":0.015,"chute":0.65,"pourquoi":"Ventes en hausse de 50 % sur un an. Risque : pas encore rentable.","source":"https://investors.ouster.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026","signal":"Les ventes de produits baissent sur un an, deux trimestres de suite."}
+  ],
+  "portefeuilles": [
+    {"nom":"Prudent","positions":{"XEQT":18000,"SMH":500,"CCO":500,"FBTC":500,"OUST":500}},
+    {"nom":"Audacieux","positions":{"XEQT":15000,"SMH":1250,"CCO":1250,"FBTC":1250,"OUST":1250}},
+    {"nom":"Tout spéculatif","positions":{"SMH":5000,"CCO":5000,"FBTC":5000,"OUST":5000}},
+    {"nom":"Repère","positions":{"XEQT":20000}}
+  ],
+  "historique": [
+    {"date":"2026-12-24","prix":{"XEQT":44.805,"SMH":448.65,"CCO":97.15,"FBTC":23.34,"OUST":28.91},"usdcad":1.43435,"distributions":{"XEQT":0}}
+  ]
+}
